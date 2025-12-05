@@ -1,0 +1,20 @@
+# Backend dependencies
+fastapi==0.109.0
+uvicorn==0.27.0
+sqlalchemy==2.0.25
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# AI/ML
+openai==1.10.0
+python-dotenv==1.0.0
+
+# PDF Processing
+PyMuPDF==1.23.8
+
+# Frontend
+flet==0.19.0
+
+# Utilities
+httpx==0.26.0
